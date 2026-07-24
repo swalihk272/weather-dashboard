@@ -1,36 +1,69 @@
 # 🌤️ Weather Dashboard
 
-A responsive Weather Dashboard built using HTML, CSS, and JavaScript.  
-It fetches real-time weather data using the OpenWeather API.
+A modern and responsive Weather Dashboard built using HTML, CSS, and JavaScript.  
+It provides real-time weather information using the OpenWeather API.
 
 ## 🚀 Features
 
-- Search weather by city
-- Current weather information
-- 5-day weather forecast
-- Temperature and humidity
-- Wind speed
-- Weather icons
-- Dark/Light mode
-- Responsive design
-- Favorite cities using Local Storage
+- 🔍 Search weather by city name
+- 🌡️ Display current temperature
+- 🌤️ Current weather conditions
+- 📅 5-day weather forecast
+- 💧 Humidity information
+- 💨 Wind speed
+- 🌅 Sunrise and sunset details
+- ⭐ Add cities to favorites
+- 💾 Favorites stored using Local Storage
+- 🌙 Dark / Light mode
+- 📱 Responsive design
+- ⚠️ Error handling for invalid city names
+- ⏳ Loading indicator while fetching data
 
 ## 🛠️ Technologies Used
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
-- OpenWeather API
 - Fetch API
+- Async / Await
+- OpenWeather API
 - Local Storage
 
 ## 📂 Project Structure
 
-- `index.html` - Main HTML file
-- `style.css` - Styling
-- `script.js` - JavaScript functionality
-- `images/` - Project images
+weather-dashboard/
+│
+├── index.html
+├── style.css
+├── script.js
+├── config.js
+├── images/
+└── README.md
+
+## ⚙️ How It Works
+
+1. Enter a city name in the search box.
+2. The application sends a request to the OpenWeather API.
+3. Weather data is fetched using the Fetch API and Async/Await.
+4. The current weather and forecast are displayed on the dashboard.
+5. Favorite cities can be saved using Local Storage.
+
+## 🎯 What I Learned
+
+Through this project, I practiced:
+
+- Working with APIs
+- Fetch API
+- Promises
+- Async / Await
+- Error handling using Try/Catch
+- DOM manipulation
+- Local Storage
+- Responsive web design
+- Handling asynchronous JavaScript
 
 ## 👨‍💻 Author
 
 **Swalih K**
+
+Built as part of my web development learning journey.
