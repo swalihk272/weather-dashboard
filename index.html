@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-cloud-sun"></i>
+
+<h2>Weather Dashboard</h2>
+
+</div>
+
+<div class="right-menu">
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</div>
+
+</header>
+
+<div class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Search City...">
+
+<button id="searchBtn">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</button>
+
+</div>
+
+<section class="weather-card">
+
+<div class="left">
+
+<h1 id="cityName"></h1>
+
+<p id="date"></p>
+
+<div class="temp">
+
+<span id="temperature"></span>
+
+<span>°C</span>
+
+</div>
+
+<h3 id="description">Overcast Clouds</h3>
+
+</div>
+
+<div class="right">
+
+<img id="weatherIcon"
+src=""
+alt="weather">
+
+</div>
+
+</section>
+
+<section class="details">
+
+<div class="card">
+
+<i class="fa-solid fa-temperature-half"></i>
+
+<h4>Feels Like</h4>
+
+<p id="feelsLike">30°C</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-droplet"></i>
+
+<h4>Humidity</h4>
+
+<p id="humidity">65%</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-wind"></i>
+
+<h4>Wind</h4>
+
+<p id="wind">3 m/s</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-eye"></i>
+
+<h4>Visibility</h4>
+
+<p id="visibility">10 km</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-sun"></i>
+
+<h4>Sunrise</h4>
+
+<p id="sunrise">6:02 AM</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-moon"></i>
+
+<h4>Sunset</h4>
+
+<p id="sunset">6:48 PM</p>
+
+</div>
+
+</section>
+
+<section class="hourly">
+
+<h2>Hourly Forecast</h2>
+
+<div id="hourlyContainer">
+
+</div>
+
+</section>
+
+<section class="forecast">
+
+<h2>5 Day Forecast</h2>
+
+<div id="forecastContainer">
+
+</div>
+
+</section>
+
+<section class="favorites">
+
+<div class="title">
+
+<h2>Favorite Cities</h2>
+
+<button id="addFavorite">
+
+<i class="fa-solid fa-heart"></i>
+
+</button>
+
+</div>
+
+<div id="favoriteContainer">
+
+</div>
+
+</section>
+
+<footer>
+
+<p>🌍 Know the weather, anywhere, anytime.</p>
+
+</footer>
+
+</div>
+
+<script src="config.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
